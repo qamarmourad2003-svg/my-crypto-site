@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة العملات الرقمية | تحديث لحظي</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>📈 أسعار العملات الرقمية (تحديث لحظي)</h1>
+            <p>متابعة أهم العملات في السوق العالمي.</p>
+        </header>
+
+        <main>
+            <div class="loading">جاري تحميل البيانات...</div>
+            <table id="cryptoTable" style="display: none;">
+                <thead>
+                    <tr>
+                        <th>العملة</th>
+                        <th>السعر (USD)</th>
+                        <th>تغيير 24 ساعة (%)</th>
+                        <th>القيمة السوقية (Market Cap)</th>
+                    </tr>
+                </thead>
+                <tbody id="cryptoBody">
+                    <!-- البيانات ستضاف هنا بواسطة JavaScript -->
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
